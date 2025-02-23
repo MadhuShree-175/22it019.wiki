@@ -1,4 +1,13 @@
 git installation
 ![image](https://github.com/user-attachments/assets/cc85cbd6-c412-4971-b9da-f12282a0d365)
 working on 3 stages:
+1.git add
+2.git commit
+3.gir push
+
 ![image](https://github.com/user-attachments/assets/df90149e-fe86-4af8-9f01-ad23119bfa0a)
+
+step1:
+![image](https://github.com/user-attachments/assets/d35021a2-c87c-4159-8d2d-083351e32eea)
+step2:
+![image](https://github.com/user-attachments/assets/ee677c34-cd67-4656-9783-58a7b006a814)
