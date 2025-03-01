@@ -61,4 +61,12 @@ docker pull an application :
 ![image](https://github.com/user-attachments/assets/87799c24-2c4f-4fcc-a0cf-29e31ca3940a)
 
 
+![image](https://github.com/user-attachments/assets/cc1b0c42-aed0-4d06-b88f-adc13604234e)
+
+application:
+![image](https://github.com/user-attachments/assets/b063b914-27cb-4ad8-8548-160de9d17eed)
+![image](https://github.com/user-attachments/assets/053dff68-df13-41f9-874d-7eb19c814fd5)
+![image](https://github.com/user-attachments/assets/e5e709b8-efe9-41ee-935a-017705dcfb78)
+
+
 
