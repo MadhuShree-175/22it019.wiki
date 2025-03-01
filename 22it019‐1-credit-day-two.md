@@ -1,0 +1,30 @@
+docker# 
+### error:
+C:\Windows\System32>wsl --update
+Downloading: Windows Subsystem for Linux 2.4.11
+Installing: Windows Subsystem for Linux 2.4.11
+Windows Subsystem for Linux 2.4.11 has been installed.
+The operation completed successfully.
+Checking for updates.
+The most recent version of Windows Subsystem for Linux is already installed.
+
+C:\Windows\System32>docker version
+Client:
+ Version:           27.5.1
+ API version:       1.47
+ Go version:        go1.22.11
+ Git commit:        9f9e405
+ Built:             Wed Jan 22 13:41:44 2025
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+error during connect: Get "http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/v1.47/version": open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+
+docker version:
+![image](https://github.com/user-attachments/assets/eb37e755-5352-4405-9a1f-2c7fa9cd3144)
+docker image:
+![image](https://github.com/user-attachments/assets/f3f798f6-c47a-4b75-a1b2-e464d4757417)
+docker pull:
+![image](https://github.com/user-attachments/assets/84c20864-d035-4518-87ce-a7e66608a8ce)
+
+
+
