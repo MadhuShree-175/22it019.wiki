@@ -23,8 +23,12 @@ docker version:
 ![image](https://github.com/user-attachments/assets/eb37e755-5352-4405-9a1f-2c7fa9cd3144)
 docker image:
 ![image](https://github.com/user-attachments/assets/f3f798f6-c47a-4b75-a1b2-e464d4757417)
+![image](https://github.com/user-attachments/assets/86de932b-7b9a-4f4a-a7a8-3309830d5abd)
+
 docker pull:
 ![image](https://github.com/user-attachments/assets/84c20864-d035-4518-87ce-a7e66608a8ce)
+
+
 
 
 
