@@ -54,7 +54,11 @@ docker pull an application :
 ![image](https://github.com/user-attachments/assets/4caa5f63-1696-491a-a4a8-9014db7b67ab)
 ![image](https://github.com/user-attachments/assets/6af74870-7695-4e96-9f8a-b4f09029aeff)
 
+### docker login:
+![image](https://github.com/user-attachments/assets/5ba329fc-63e0-48ce-9edb-07f9d983ddfc)
 
+### docker logout:
+![image](https://github.com/user-attachments/assets/87799c24-2c4f-4fcc-a0cf-29e31ca3940a)
 
 
 
