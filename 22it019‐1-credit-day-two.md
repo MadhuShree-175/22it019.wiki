@@ -50,6 +50,9 @@ docker image:
 docker image run:
 ![image](https://github.com/user-attachments/assets/6c0558d3-d743-4951-a5ba-27c19b9b0a04)
 ![image](https://github.com/user-attachments/assets/216e341f-28ed-413b-9981-dbfd199f57dc)
+![image](https://github.com/user-attachments/assets/00a19e7f-d4d6-43d9-b978-0fe83ac27582)
+![image](https://github.com/user-attachments/assets/4caa5f63-1696-491a-a4a8-9014db7b67ab)
+![image](https://github.com/user-attachments/assets/6af74870-7695-4e96-9f8a-b4f09029aeff)
 
 
 
