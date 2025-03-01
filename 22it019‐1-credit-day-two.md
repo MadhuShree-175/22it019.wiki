@@ -1,5 +1,5 @@
-docker# 
-### error:
+# docker
+# error:
 C:\Windows\System32>wsl --update
 Downloading: Windows Subsystem for Linux 2.4.11
 Installing: Windows Subsystem for Linux 2.4.11
@@ -28,6 +28,14 @@ docker image:
 docker pull:
 ![image](https://github.com/user-attachments/assets/84c20864-d035-4518-87ce-a7e66608a8ce)
 
+![image](https://github.com/user-attachments/assets/19d2def0-d9b7-4c27-9df7-12d63bff5207)
+
+![image](https://github.com/user-attachments/assets/5c240f60-87f5-4333-8ac4-30a9e3f97778)
+
+![image](https://github.com/user-attachments/assets/5e803e8f-c5c4-4af8-8209-12c2b64fd590)
+
+ docker image delete:
+![image](https://github.com/user-attachments/assets/054aca48-ccba-4e90-a8b7-f323184eb062)
 
 
 
