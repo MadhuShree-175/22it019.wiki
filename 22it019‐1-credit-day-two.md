@@ -1,5 +1,5 @@
 # docker
-# error:
+### error:
 C:\Windows\System32>wsl --update
 Downloading: Windows Subsystem for Linux 2.4.11
 Installing: Windows Subsystem for Linux 2.4.11
@@ -19,13 +19,13 @@ Client:
  Context:           desktop-linux
 error during connect: Get "http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/v1.47/version": open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
 
-docker version:
+### docker version:
 ![image](https://github.com/user-attachments/assets/eb37e755-5352-4405-9a1f-2c7fa9cd3144)
 docker image:
 ![image](https://github.com/user-attachments/assets/f3f798f6-c47a-4b75-a1b2-e464d4757417)
 ![image](https://github.com/user-attachments/assets/86de932b-7b9a-4f4a-a7a8-3309830d5abd)
 
-docker pull:
+### docker pull:
 ![image](https://github.com/user-attachments/assets/84c20864-d035-4518-87ce-a7e66608a8ce)
 
 ![image](https://github.com/user-attachments/assets/19d2def0-d9b7-4c27-9df7-12d63bff5207)
@@ -34,8 +34,23 @@ docker pull:
 
 ![image](https://github.com/user-attachments/assets/5e803e8f-c5c4-4af8-8209-12c2b64fd590)
 
- docker image delete:
+ ### docker image delete:
 ![image](https://github.com/user-attachments/assets/054aca48-ccba-4e90-a8b7-f323184eb062)
+
+### docker image run:
+![image](https://github.com/user-attachments/assets/1fc4a1b7-c85b-4d62-9fb9-66e487ded8ed)
+ docker container view :
+![image](https://github.com/user-attachments/assets/6c70ade2-a7f6-493d-bf2c-4e89a573333f)
+### docker container delete:
+![image](https://github.com/user-attachments/assets/1d87004b-dc60-4bbb-b12c-b89c86b9142f)
+docker pull an application :
+![image](https://github.com/user-attachments/assets/09c21842-9907-4dc6-90ab-ddd3c2c6c8dd)
+docker image:
+![image](https://github.com/user-attachments/assets/5084ca00-44bc-4ba1-a824-fae5075f07ce)
+docker image run:
+![image](https://github.com/user-attachments/assets/6c0558d3-d743-4951-a5ba-27c19b9b0a04)
+![image](https://github.com/user-attachments/assets/216e341f-28ed-413b-9981-dbfd199f57dc)
+
 
 
 
