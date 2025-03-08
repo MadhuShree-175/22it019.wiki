@@ -1,3 +1,6 @@
+accuracy:
+![image](https://github.com/user-attachments/assets/972ace6c-00a3-49ae-9854-fbbf4d58bdcc)
+
 created a pip line:
 ![image](https://github.com/user-attachments/assets/f2def8eb-ee7d-42ee-9597-6ecd3a1df171)
 
