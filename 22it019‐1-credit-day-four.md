@@ -9,3 +9,6 @@ created a pip line:
 
 ![image](https://github.com/user-attachments/assets/628ffcb9-0d74-4306-8c96-45446e14a21b)
 ![image](https://github.com/user-attachments/assets/f4c93547-d64b-4ccb-8d44-d47cfdfb1582)
+
+using all commands:
+![image](https://github.com/user-attachments/assets/0038a4d6-160b-4e5d-ac09-9dc0735b9138)
