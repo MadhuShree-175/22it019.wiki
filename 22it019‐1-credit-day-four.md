@@ -12,3 +12,7 @@ created a pip line:
 
 using all commands:
 ![image](https://github.com/user-attachments/assets/0038a4d6-160b-4e5d-ac09-9dc0735b9138)
+
+
+final step:
+![image](https://github.com/user-attachments/assets/ff3f2a02-df45-43ec-be1d-b4309a55a724)
